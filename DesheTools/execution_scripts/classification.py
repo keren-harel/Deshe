@@ -1271,6 +1271,7 @@ class SekerPoint(FcRow):
         row_values_d= {
             40111: speciesComposition_dict.get(standtype),
             40110: 'לא יער',
+            40119: 'לא יער',
             40124: 'אין_עצים', #domain value has underscore instead of space.
             40022: 'לא רלוונטי',
             40024: None,
