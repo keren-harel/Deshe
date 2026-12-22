@@ -181,6 +181,9 @@ function CodeSpTreeKKL(code)
            case "1221": 
                   Sp="טטרקליניס ארטיקולטה";
                   break;
+           case "1326": 
+                  Sp="טכסודיון דו טורי";
+                  break;
            case "3121": 
                   Sp="כליל החורש";
                   break;
