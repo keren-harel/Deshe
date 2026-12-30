@@ -347,7 +347,14 @@ if valid_pairs:
     array = df.to_records(index=False)
     arcpy.da.NumPyArrayToFeatureClass(array, output_doublePoints, ("x", "y"),sr)
 else:
-    arcpy.AddWarning("No valid point pairs found.")
+    separator = "=" * 60
+    arcpy.AddMessage(
+        f"\n{separator}\n"
+        "DUPLICATE POINTS CHECK: PASSED\n"
+        "No two points in the same stand are closer than 110 m.\n"
+        f"Stands with more than one point checked: {len(stands)}\n"
+        f"{separator}\n"
+    )
 
 
 #!---------------------------------
